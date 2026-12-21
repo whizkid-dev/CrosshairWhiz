@@ -4,6 +4,25 @@ All notable changes, fixes, and feature updates for **CrosshairWhiz by whiz kid*
 
 ---
 
+## 🌏 [Unreleased] - Simplified Chinese Localization
+
+### 🌟 New Features
+- **Simplified Chinese (简体中文) UI**: the Studio, tray menu, balloon notifications and About/Update dialogs are now fully translated. Select **简体中文 (Simplified Chinese)** under **General & Language**; the switch is live and is saved as `Language=zh`.
+- **Localized pattern names**: all 31 vector patterns and 10 preset themes have Chinese names.
+- **Windows UI font**: the Chinese UI uses Microsoft YaHei UI with decorative symbols that the font cannot render removed, so no empty boxes appear.
+- **Automatic first-run language**: when `config.ini` has no `Language` entry, the app follows the Windows display language (Chinese, Greek or English). English and Greek remain available and unchanged.
+- **Reset Defaults keeps your language**: the language is a UI preference and is no longer reset to English.
+
+---
+
+## 🛠️ [Unreleased] - Purple/Magenta Fringe Fix
+
+### 🐛 Bug Fixes
+- **No more magenta/purple edges on the transparent overlay**: the overlay no longer uses `TransparencyKey = Magenta`. It now renders into a 32-bit premultiplied ARGB surface and presents it with `UpdateLayeredWindow`, so anti-aliased and semi-transparent pixels keep their true per-pixel alpha and blend with the desktop instead of picking up the key colour.
+- Works for both vector patterns and imported custom PNG/JPG crosshairs, including custom opacity, scaling, rotation and placement.
+
+---
+
 ## 🚀 [v2.2.0] - 2026-08-27 (Custom Image Import Release)
 
 ### 🌟 New Features
